@@ -3,6 +3,7 @@
 A three-dimensional evergreen turns once every 36 seconds. Slashes and letters form the branches, round characters hang as glass baubles, and a winding string of lights sparkles under a five-point star. The snow, lights, and rotation share a seamless loop.
 
 [Watch the 36-second animation](christmas-tree.mp4)
+![View image](image.png)
 
 ## Run the animation
 
